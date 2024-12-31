@@ -18,7 +18,7 @@ Maven
     <dependency>
         <groupId>io.github.xiefrish2021</groupId>
         <artifactId>nbt</artifactId>
-        <version>${LATEST_VERSION}</version>
+        <version>最新版本</version>
     </dependency>
 </dependencies>
 ```
@@ -35,7 +35,7 @@ repositories {
 }
 
 dependencies {
-    implementation group: 'io.github.xiefrish2021', name: 'nbt', version: '${LATEST_VERSION}'
+    implementation group: 'io.github.xiefrish2021', name: 'nbt', version: '最新版本'
 }
 ```
 
@@ -48,7 +48,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.xiefrish2021:nbt:${LATEST_VERSION}")
+    implementation("io.github.xiefrish2021:nbt:最新版本")
 }
 ```
 我们的NBT库不能通过Maven中央仓库直接引入，需要引入我们的第三方仓库。\
