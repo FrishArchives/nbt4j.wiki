@@ -4,8 +4,8 @@
 > 仓库虽然给出了jar源包，但是还是不推荐直接地jar引入，应该使用Maven，Gradle等自动构建工具
 
 安装该NBT库过程非常简单。
-Maven和Gradle的构建脚本已经在README.md里面给出了安装方法，但是我们还是要在这里说清楚。\
-#### Maven
+Maven和Gradle的构建脚本已经在README.md里面给出了安装方法，但是我们还是要在这里说清楚。
+### Maven
 ```xml
 <repositories>
     <repository>
@@ -23,7 +23,7 @@ Maven和Gradle的构建脚本已经在README.md里面给出了安装方法，但
 </dependencies>
 ```
 
-#### Gradle
+### Gradle
 ```groovy
 repositories {
     maven {
@@ -39,7 +39,7 @@ dependencies {
 }
 ```
 
-#### Gradle (Kotlin)
+### Gradle (Kotlin)
 ```groovy
 repositories {
     maven("https://repo.menthamc.com/repository/maven-public/")
